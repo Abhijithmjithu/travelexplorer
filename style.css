@@ -1,0 +1,115 @@
+body{
+    margin: 0;
+    background-color: #FFF8F2;
+}
+
+header{
+    text-align: center;
+    background-color: #F77F00;
+    color: white;
+    padding: 8px;
+    height: 100px;
+}
+
+nav{
+    background-color: #FF9F68;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+main{
+    text-align: center;
+}
+
+main img{
+    width: 60%;
+    margin: 10px;
+}
+
+main li, .contact p{
+    margin-bottom: 10px;
+}
+
+
+ul{
+    list-style: none;
+}
+
+
+.choose, .destination, .reviews, .mission, .team, .journey, .includes, .gallery, .contact, .form{
+    padding-left: 50px;
+}
+
+.packages{
+    text-align: center;
+}
+
+table{
+    width: 70%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+    margin-bottom: 10px;
+}
+
+th, td{
+    text-align: center;
+    border: 2px solid #F77F00;
+    padding: 10px;
+}
+
+th{
+    background-color: #E76F51;
+    color: white;
+}
+
+footer{
+    text-align: center;
+    background-color: #C44536;
+    color: white;
+    height: 30px;
+    align-content: center;
+}
+
+p{
+    margin: 0;
+}
+
+.includes ul, .destination ul{
+    list-style: disc;
+}
+
+main a{
+    text-decoration: none;
+    color: black;
+    font-size: large;
+}
+
+input,
+select,
+textarea{
+    padding: 5px;
+    margin-top: 5px;
+}
+
+iframe,
+audio,
+video{
+    margin-bottom: 10px;
+}
+
+button{
+    padding: 7px;
+    background-color: #F77F00;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
